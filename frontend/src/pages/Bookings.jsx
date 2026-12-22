@@ -2999,7 +2999,7 @@ const Bookings = () => {
                 {summaryVisibility.ratePerHead && (
                   <div>
                     <span>Rate / Head</span>
-                    <b>{ratePerHead.toLocaleString(undefined, { maximumFractionDigits: 0 })}</b>
+                    <b>{Math.trunc(ratePerHead).toLocaleString()}</b>
                   </div>
                 )}
                 {summaryVisibility.venue && (
@@ -3061,7 +3061,7 @@ const Bookings = () => {
               <div className="reservation-console__grand-total">
                 <div>
                   <span>Grand Total</span>
-                  <strong>PKR {grandTotal.toLocaleString()}</strong>
+                  <strong>PKR {Math.trunc(grandTotal).toLocaleString()}</strong>
                 </div>
                 {summaryVisibility.tax && <small>Inclusive Taxes</small>}
               </div>
@@ -3660,7 +3660,7 @@ const Bookings = () => {
                         <span style={{ fontSize: '11px', fontWeight: '800', textTransform: 'uppercase', tracking: '0.05em', color: 'var(--text-muted)' }}>Grand Total</span>
                         <div style={{ textAlign: 'right' }}>
                           <span style={{ fontSize: '10px', fontWeight: '700', color: 'var(--primary)', marginRight: '4px' }}>PKR</span>
-                          <span style={{ fontSize: '22px', fontWeight: '900', color: 'var(--primary)', tracking: '-0.02em' }}>{grandTotal.toLocaleString()}</span>
+                          <span style={{ fontSize: '22px', fontWeight: '900', color: 'var(--primary)', tracking: '-0.02em' }}>{Math.trunc(grandTotal).toLocaleString()}</span>
                         </div>
                       </div>
 
